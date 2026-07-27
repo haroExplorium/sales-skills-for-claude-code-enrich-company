@@ -1,21 +1,37 @@
-# Sales Skills for Claude Code: Enrich Company
+<h1 align="center">Sales Skills for Claude Code: Enrich Company</h1>
 
-> Pull a single company's full profile in Explorium. Accepts a domain, company name, or business_id and returns firmographics, technographics, financial metrics, funding history, workforce trends, competitive landscape, and the contact pool count.
+<p align="center">
+  <strong>Pull a single company's full profile in Explorium. Accepts a domain, company name, or business_id and returns firmographics, technographics, financial metrics, funding history, workforce trends, competitive landscape, and the contact pool count.</strong>
+</p>
 
-## What This Skill Does
+---
 
-Resolve a single company to its Explorium business_id and return a complete profile across firmographics, tech, financials, funding, hiring, and contact coverage.
+## Overview
+
+Drop this skill into Claude Code and your AI agent gains the ability to resolve a single company to its explorium business_id and return a complete profile across firmographics, tech, financials, funding, hiring, and contact coverage.
+
+This skill is part of a 14-skill series covering the full B2B sales workflow, powered by the [Explorium AgentSource API](https://explorium.ai) — 350M+ people, 80M+ companies, real-time firmographics, technographics, funding signals, and verified contact data.
+
+## Repository structure
+
+```
+.
+├── SKILL.md     # Full skill definition — input, workflow, output format, limitations
+├── llms.txt     # AI-readable summary of this skill and the full series
+└── README.md
+```
 
 ## Installation
 
-Install the [Explorium CLI](https://github.com/explorium-ai/cli) and add this skill to your Claude Code agent:
+### Claude Code
 
 ```bash
-pip install explorium-cli
-explorium config init -k YOUR_API_KEY
+/plugin marketplace add https://github.com/explorium-ai/Agent-skills
 ```
 
-Copy `SKILL.md` into your Claude Code skills directory, or use it via the [Vibe Prospecting plugin](https://vibeprospecting.ai).
+### Cursor / Windsurf / any agent that reads Markdown
+
+Point your agent at `SKILL.md` for the full skill instructions.
 
 ## Usage
 
@@ -23,16 +39,7 @@ Copy `SKILL.md` into your Claude Code skills directory, or use it via the [Vibe 
 Invoke with your target account or dataset.
 ```
 
-## Key Files
-
-- **[SKILL.md](SKILL.md)** — Full skill: input spec, step-by-step workflow, output format, limitations
-- **[llms.txt](llms.txt)** — AI-readable index of this skill and all related skills
-
-## Powered by Explorium
-
-This skill uses the [Explorium AgentSource API](https://explorium.ai) — 350M+ people, 80M+ companies, real-time firmographics, technographics, funding signals, and verified contact data.
-
-## Related Skills
+## Related skills in this series
 
 - [Account Contact Shortlist](https://github.com/haroExplorium/sales-skills-for-claude-code-account-contact-shortlist)
 - [Account Fit Rank](https://github.com/haroExplorium/sales-skills-for-claude-code-account-fit-rank)
@@ -50,4 +57,4 @@ This skill uses the [Explorium AgentSource API](https://explorium.ai) — 350M+ 
 
 ## License
 
-MIT — see [LICENSE](LICENSE)
+MIT
