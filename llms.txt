@@ -1,0 +1,33 @@
+# Sales Skills for Claude Code: Enrich Company
+
+> Pull a single company's full profile in Explorium. Accepts a domain, company name, or business_id and returns firmographics, technographics, financial metrics, funding history, workforce trends, competitive landscape, and the contact pool count.
+
+## Summary
+
+This repository contains the `enrich-company` skill for Claude Code — part of a 14-skill series covering the full B2B sales workflow, powered by the Explorium AgentSource API.
+
+## Key Files
+
+- [README.md](README.md): Overview, installation, and usage
+- [SKILL.md](SKILL.md): Full skill definition — workflow, input spec, output format, limitations
+
+## All Skills in This Series
+
+- Account Contact Shortlist: https://github.com/haroExplorium/sales-skills-for-claude-code-account-contact-shortlist
+- Account Fit Rank: https://github.com/haroExplorium/sales-skills-for-claude-code-account-fit-rank
+- Account Research: https://github.com/haroExplorium/sales-skills-for-claude-code-account-research
+- Clean Data: https://github.com/haroExplorium/sales-skills-for-claude-code-clean-data
+- Competitor Research: https://github.com/haroExplorium/sales-skills-for-claude-code-competitor-research
+- Decision Makers Map: https://github.com/haroExplorium/sales-skills-for-claude-code-decision-makers-map
+- Enrich Company: https://github.com/haroExplorium/sales-skills-for-claude-code-enrich-company
+- Enrich Contact: https://github.com/haroExplorium/sales-skills-for-claude-code-enrich-contact
+- List Builder: https://github.com/haroExplorium/sales-skills-for-claude-code-list-builder
+- Lookalike Accounts: https://github.com/haroExplorium/sales-skills-for-claude-code-lookalike-accounts
+- Market Sizing: https://github.com/haroExplorium/sales-skills-for-claude-code-market-sizing
+- Meeting Prep: https://github.com/haroExplorium/sales-skills-for-claude-code-meeting-prep
+- Personalize Email: https://github.com/haroExplorium/sales-skills-for-claude-code-personalize-email
+- Score Leads: https://github.com/haroExplorium/sales-skills-for-claude-code-score-leads
+
+## Source
+
+https://github.com/explorium-ai/Agent-skills/tree/main/skills/enrich-company
